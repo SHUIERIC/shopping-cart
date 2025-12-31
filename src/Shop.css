@@ -1,0 +1,71 @@
+.shop-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  padding: 2rem;
+}
+
+/* Flex-based card sizing: 3 per row */
+.product-card {
+  background-color: #f8f8f8;
+  border: 1px solid #0e0707;
+  border-radius: 8px;
+  padding: 1rem;
+  flex: 1 1 calc(33.333% - 1rem); /* grow, shrink, basis */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  box-sizing: border-box;
+  min-width: 200px; /* optional: prevent too small cards */
+}
+
+.product-card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.product-card p {
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+  height: 60px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.product-card div {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.product-card input[type="number"] {
+  width: 50px;
+  text-align: center;
+  padding: 0.2rem;
+}
+
+.product-card button {
+  padding: 0.3rem 0.6rem;
+  border: none;
+  background-color: #004080;
+  color: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.product-card button:hover {
+  background-color: #003060;
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+  .product-card {
+    flex: 1 1 calc(50% - 1rem); /* 2 per row */
+  }
+}
+
+@media (max-width: 600px) {
+  .product-card {
+    flex: 1 1 100%; /* 1 per row */
+  }
+}

@@ -1,0 +1,26 @@
+/* Navbar container */
+.navbar {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  padding: 1rem;
+  background-color: #004080; /* dark blue */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Navbar buttons */
+.navbar button {
+  background-color: #ffffff;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  color: #004080;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.navbar button:hover {
+  background-color: #004080;
+  color: #ffffff;
+}
